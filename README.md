@@ -34,6 +34,16 @@ python3 -m http.server 8080
 └── README.md
 ```
 
+## 发布到 GitHub Pages
+
+1. 在 GitHub 创建公开仓库。
+2. 推送本目录内容到默认分支（`main`）。
+3. 进入仓库 **Settings → Pages**。
+4. Source 选择 `Deploy from a branch`，分支选择 `main`、目录选择 `/ (root)`，保存。
+5. 访问 `https://<用户名>.github.io/<仓库名>/`。
+
+> 仓库根目录的 `.nojekyll` 文件用于关闭 Jekyll 构建，确保 `assets/`、`downloads/` 等目录原样发布。
+
 ## 发布到 Gitee Pages
 
 1. 在 Gitee 创建公开仓库。
