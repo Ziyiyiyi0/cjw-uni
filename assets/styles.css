@@ -118,6 +118,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .feature-kicker { display: block; margin-bottom: 8px; color: var(--teal); font-size: 12px; font-weight: 700; }
 .feature-card h3 { margin: 0 0 10px; font-size: 23px; }
 .feature-card p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.85; }
+.feature-note { margin: 12px 0 0; padding-top: 12px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; line-height: 1.75; }
 
 .download { background: linear-gradient(145deg, #0a5268, #0f7f96 55%, #43b9c4); color: white; }
 .download-card { display: grid; grid-template-columns: 1.2fr .8fr; gap: 40px; align-items: center; padding: 52px; border-radius: 36px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.18); box-shadow: 0 20px 70px rgba(0, 35, 47, .18); }
